@@ -1,0 +1,3 @@
+Welcome to the Simple Line Editor.
+Edit this sample document using numbered commands.
+Hi, this is my first line editor!
